@@ -24,3 +24,12 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# AI-assistant / internal process scaffolding (local only)
+.duo/
+start.md
+NSTT-Lite_10_Plan_Roadmap.md
+.claude/
+*dearclaude*
+*dearcursor*
+CODEX_INSTRUCTIONS.md
